@@ -26,7 +26,7 @@ templates:
       state_class: measurement
       state_topic: "my_topic/path/%(identifier)s/my_device/sensor"
       unique_id: "%(object_id)s"
-      object_id: "%(object_id)s"
+      default_entity_id: "%(component)s.%(object_id)s"
       value_template: '{{ value | float | round(1) }}'
 
 entities:
